@@ -28,3 +28,9 @@ https://docs.hortonworks.com/HDPDocuments/HDP3/HDP-3.0.1/release-notes/content/c
 
 - 반도체 공정을 위한 SEMI 표준 프로토콜 SECS의 이해
 http://icnweb.kr/2015/%EB%B0%98%EB%8F%84%EC%B2%B4-%EA%B3%B5%EC%A0%95%EC%9D%84-%EC%9C%84%ED%95%9C-semi-%ED%91%9C%EC%A4%80-%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C-secs%EC%9D%98-%EC%9D%B4%ED%95%B4/
+
+
+RMS: 설비 표준 Recipe 관리 및 제어로 공정 사고 예방
+FDC: 실시간 센서 모니터링, 이상 여부 감지 및 피드백 제어
+EPT: 설비 상태 및 성능 지표, 유실 원인 분석을 통한 효율 향상
+SPC: 공정/계측 데이터의 통계적 분석을 통한 조기 이상 발견
