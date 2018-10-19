@@ -16,3 +16,9 @@ http://readme.skplanet.com/wp-content/uploads/3-3-서정욱_SK-주식회사-CC_�
 https://libraries.io/github/wosyingjun/Leek
 https://www.slideshare.net/tedwon/real-time-bigdataanalyticspracticewithunstructureddata
 http://blog.cloudera.com/blog/2014/11/flafka-apache-flume-meets-apache-kafka-for-event-processing/
+http://www.zdnet.co.kr/news/news_view.asp?artice_id=20170118155937 Apache Beam
+http://gyrfalcon.tistory.com/entry/Flink-1-%EC%86%8C%EA%B0%9C-Basic-Concept apache flink
+http://gyrfalcon.tistory.com/entry/Flink-1-소개-Basic-Concept
+https://industrialiot.co.kr/iiotplatform/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=43074&t=board
+https://www.gta.ufrj.br/ftp/gta/TechReports/ALD16b.pdf
+https://margaretsoftware.files.wordpress.com/2014/12/ecb0a8ec84b8eb8c80-ec8ba4ec8b9ceab084-ebb985eb8db0ec9db4ed84b0-ebb684ec82b0-ec8b9cec8aa4ed859c-eb8f99ed96a5-ec8aa4ed8c8ced81acec9980.pdf
