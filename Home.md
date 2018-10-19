@@ -12,3 +12,7 @@ http://hamait.tistory.com/439
 
 Kafka http://epicdevs.com/17
 http://readme.skplanet.com/wp-content/uploads/3-3-서정욱_SK-주식회사-CC_실시간-분산병렬-CEP-플랫폼-구축사례.pdf
+
+https://libraries.io/github/wosyingjun/Leek
+https://www.slideshare.net/tedwon/real-time-bigdataanalyticspracticewithunstructureddata
+http://blog.cloudera.com/blog/2014/11/flafka-apache-flume-meets-apache-kafka-for-event-processing/
