@@ -22,3 +22,9 @@ http://gyrfalcon.tistory.com/entry/Flink-1-소개-Basic-Concept
 https://industrialiot.co.kr/iiotplatform/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=43074&t=board
 https://www.gta.ufrj.br/ftp/gta/TechReports/ALD16b.pdf
 https://margaretsoftware.files.wordpress.com/2014/12/ecb0a8ec84b8eb8c80-ec8ba4ec8b9ceab084-ebb985eb8db0ec9db4ed84b0-ebb684ec82b0-ec8b9cec8aa4ed859c-eb8f99ed96a5-ec8aa4ed8c8ced81acec9980.pdf
+
+https://ko.hortonworks.com/ecosystems/    HDP 플랫폼
+https://docs.hortonworks.com/HDPDocuments/HDP3/HDP-3.0.1/release-notes/content/comp_versions.html  HDP 제공 오픈소스
+
+- 반도체 공정을 위한 SEMI 표준 프로토콜 SECS의 이해
+http://icnweb.kr/2015/%EB%B0%98%EB%8F%84%EC%B2%B4-%EA%B3%B5%EC%A0%95%EC%9D%84-%EC%9C%84%ED%95%9C-semi-%ED%91%9C%EC%A4%80-%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C-secs%EC%9D%98-%EC%9D%B4%ED%95%B4/
